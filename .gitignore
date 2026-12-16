@@ -1,0 +1,29 @@
+# python bytecode
+__pycache__/
+*.py[cod]
+
+# virtual environments
+.venv/
+venv/
+env/
+
+# environment and secrets
+.env
+.env.*
+!.env.example
+
+# test and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# os
+.DS_Store
+
+# logs and local databases
+*.log
+*.sqlite3
