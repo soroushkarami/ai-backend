@@ -19,3 +19,8 @@ A production-grade Python backend for document processing, semantic search, and 
 ## Project Status
 
 Week 1: Linux, Git, and environment setup
+## ROADMAP
+
+- Week 1: Linux, Git, Docker env setup
+- Week 2: Production Dockerfiles and Compose
+- Week 3: Multi-container systems
