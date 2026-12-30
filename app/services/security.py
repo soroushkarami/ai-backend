@@ -30,7 +30,7 @@ def verify_password(password: str, hashed: str) -> bool:
 ALGORITHM = 'HS256'
 ACCESS_TOKEN_EXPIRE_MINUTES = 30
 
-def create_access_token(subject: ste | int) -> str:
+def create_access_token(subject: str | int) -> str:
     """
     Sign a JWT for the given user id. Returns the token string.
     """
